@@ -34,6 +34,12 @@ Students and fresh graduates struggle to evaluate how closely their skills align
 
 ---
 
-### 🖼️ System Workflow & Use-Case Diagrams
+### 🖼️ System Workflow & Architecture Diagrams
 ![JOBFIT End-to-End Workflow](screenshots/jobfit_workflow.png)
 ![JOBFIT UML Use-Case Diagram](screenshots/jobfit_usecase.png)
+![JOBFIT System Architecture](screenshots/jobfit_architecture.png)
+
+### 🖥️ Live Prototype Interface
+![JOBFIT Resume Upload & Target Job Selection](screenshots/jobfit_ui_upload.png)
+![JOBFIT Weighted Match Score & Readiness Summary](screenshots/jobfit_ui_score.png)
+![JOBFIT Skill Gap Report & 3-Stage Learning Roadmap](screenshots/jobfit_ui_roadmap.png)
